@@ -115,8 +115,15 @@ return name;
 OUTPUT
 # Deploying Transaction in Remix
 7
+
+<img width="1920" height="1200" alt="Screenshot (235)" src="https://github.com/user-attachments/assets/66dc4094-6a59-4ee3-b2c8-c3857c1dd05c" />
+
+
 # Contract Creation Output in Command Prompt
 <img width="1180" height="492" alt="image" src="https://github.com/user-attachments/assets/fc0eaa31-1340-4c3e-8410-3ca49a1f4dcd" />
+
+<img width="1510" height="1041" alt="Ajmalali PowerShell Blockchain Logs" src="https://github.com/user-attachments/assets/178132f7-556b-42ab-8a59-b7f9f007fc1c" />
+
 
 RESULT: Thus, the Private Blockchain is created, nodes are added with accounts, and Ether is transferred
 into it by creating and deploying Smart contract successfully
